@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\bin\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\bin\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\bin\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\bin\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\bin\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\refint\Simulação de Campo de Estrelas (Starfield).dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\Simulação de Campo de Estrelas (Starfield).genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Campo de Estrelas (Starfield)\obj\Debug\net10.0-windows\ref\Simulação de Campo de Estrelas (Starfield).dll
